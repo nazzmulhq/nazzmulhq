@@ -1,22 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title description">
-  <title id="title">Nazmul Haque — Software Engineer</title>
-  <desc id="description">A dark gradient banner with blue and violet accents.</desc>
+  <title id="title">Nazmul Haque — Senior Software Engineer</title>
+  <desc id="description">A dark teal gradient banner with emerald accents.</desc>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#10172a"/>
-      <stop offset="1" stop-color="#20204a"/>
+      <stop offset="0" stop-color="#0b1719"/>
+      <stop offset="1" stop-color="#102b2a"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#55d6ff"/>
-      <stop offset="1" stop-color="#a78bfa"/>
+      <stop offset="0" stop-color="#42e3ad"/>
+      <stop offset="1" stop-color="#69d8c3"/>
     </linearGradient>
   </defs>
   <rect width="1200" height="320" rx="24" fill="url(#background)"/>
-  <circle cx="1030" cy="45" r="190" fill="#7161ef" opacity=".16"/>
+  <circle cx="1030" cy="45" r="190" fill="#42e3ad" opacity=".16"/>
   <circle cx="1100" cy="300" r="160" fill="#38bdf8" opacity=".13"/>
   <path d="M790 320 1010 0h92L882 320z" fill="url(#accent)" opacity=".18"/>
   <path d="M925 320 1145 0h55v84l-162 236z" fill="url(#accent)" opacity=".12"/>
   <text x="82" y="138" fill="#f8fafc" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700">Nazmul Haque</text>
-  <text x="84" y="190" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="25">Software Engineer · Bangladesh</text>
+  <text x="84" y="190" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="25">Senior Software Engineer · Python · TypeScript</text>
   <rect x="84" y="224" width="72" height="4" rx="2" fill="url(#accent)"/>
 </svg>

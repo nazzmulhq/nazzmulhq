@@ -1,20 +1,26 @@
 <div align="center">
 
-![Nazmul Haque — Software Engineer](./assets/profile-banner.svg)
+![Nazmul Haque — Senior Software Engineer](./assets/profile-banner.svg)
 
 # Hi, I'm Nazmul Haque 👋
 
-### Software Engineer · Bangladesh
+### Senior Software Engineer · Bangladesh
 
-I build web applications and developer tools, with a focus on TypeScript and the JavaScript ecosystem.
+I build backend systems and full-stack products with Python and TypeScript.
 
 [Portfolio](https://www.bynazmul.com/) · [LinkedIn](https://www.linkedin.com/in/nazmul-haque-020010194/)
 
 </div>
 
-## What I work with
+## Technologies
 
-`TypeScript` · `JavaScript` · `React` · `Next.js` · `Node.js` · `Express` · `Python` · `FastAPI`
+**Languages:** `Python` · `TypeScript` · `JavaScript` · `Go` · `SQL`
+
+**Backend:** `FastAPI` · `Django` · `Node.js` · `NestJS` · `REST APIs` · `Microservices`
+
+**Frontend:** `React` · `Next.js` · `Redux Toolkit` · `Tailwind CSS` · `Ant Design`
+
+**Data & DevOps:** `PostgreSQL` · `MySQL` · `MongoDB` · `Redis` · `Docker` · `Kubernetes` · `GitHub Actions` · `Linux`
 
 ## Explore
 
