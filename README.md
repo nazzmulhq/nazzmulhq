@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/u/58416190?v=4" width="140" alt="Nazmul Haque's GitHub avatar" />
+![Nazmul Haque — Software Engineer](./assets/profile-banner.svg)
 
 # Hi, I'm Nazmul Haque 👋
 
